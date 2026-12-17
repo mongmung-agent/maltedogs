@@ -1,12 +1,12 @@
 {
   "version": "v2",
-  "tag": "v2-20261218-072121",
-  "updated_at": "2026-12-17T22:21:22Z",
-  "index_pck_bytes": 16061540,
+  "tag": "v2-20261218-074825",
+  "updated_at": "2026-12-17T22:48:27Z",
+  "index_pck_bytes": 16061876,
   "index_wasm_bytes": 26077165,
   "guest_packs_bytes": {
     "minki": 4137884,
-    "luffy": 3918560,
-    "sopung": 3954892
+    "luffy": 5054300,
+    "sopung": 5101048
   }
 }
