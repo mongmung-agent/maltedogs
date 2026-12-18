@@ -1,8 +1,8 @@
 {
   "version": "v2",
-  "tag": "v2-20261218-160924",
-  "updated_at": "2026-12-18T07:09:26Z",
-  "index_pck_bytes": 5395976,
+  "tag": "v2-20261218-162402",
+  "updated_at": "2026-12-18T07:24:03Z",
+  "index_pck_bytes": 5395928,
   "index_wasm_bytes": 26077165,
   "guest_packs_bytes": {
     "minki": 4137884,
