@@ -58,7 +58,7 @@ jobs:
           test -f dist/index.js
           test -f dist/index.wasm
           test -f dist/index.pck
-          test -f dist/bgm/room.mp3
+          test -f dist/bgm/room.m4a || test -f dist/bgm/room.mp3
           ls -lh dist
           if [ -d dist/packs ]; then
             ls -lh dist/packs
